@@ -1,0 +1,92 @@
+[
+	{ 
+        "context" : "",
+        "core" :  "內湖大樓車位申請窗口是誰？",
+        "answer" : "",
+        "score" : "0"
+	},
+	{ 
+        "context" : "",
+        "core" :  "名片申請窗口是誰",
+        "answer" : "",
+        "score" : "0"
+	},
+        {
+        "context" : "",
+        "core" :  "招募任用窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+        {
+        "context" : "",
+        "core" :  "教育訓練窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+	{ 
+        "context" : "",
+        "core" :  "勞健保、證明申請、出缺勤(請假)、識別證窗口是誰",
+        "answer" : "",
+        "score" : "0"
+	},
+        {
+        "context" : "",
+        "core" :  "薪資窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+        {
+        "context" : "",
+        "core" :  "健康護理、團保、國外出差窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+	{ 
+        "context" : "",
+        "core" :  "除教育訓練業務外其他業務窗口是誰",
+        "answer" : "",
+        "score" : "0"
+	},
+        {
+        "context" : "",
+        "core" :  "實體主機窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+        {
+        "context" : "",
+        "core" :  "AD/GWS 帳號管理窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+	{ 
+        "context" : "",
+        "core" :  "先進實驗室管理窗口是誰",
+        "answer" : "",
+        "score" : "0"
+	},
+        {
+        "context" : "",
+        "core" :  "無線網路維運窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+        {
+        "context" : "",
+        "core" :  "防火牆政策窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+        {
+        "context" : "",
+        "core" :  "窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        },
+        {
+        "context" : "",
+        "core" :  "個人電腦維修窗口是誰",
+        "answer" : "",
+        "score" : "0"
+        }
+]

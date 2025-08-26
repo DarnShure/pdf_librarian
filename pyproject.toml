@@ -1,0 +1,96 @@
+[project]
+name = "chatbot_api"
+version = "1.0.2"
+description = "A simple API that exposes Mitac's chatbot"
+authors = [{ name = "Mitac" }]
+requires-python = ">=3.10,<3.11"
+readme = "README.md"
+dependencies = [
+    "torch>=2.4.0,<3",
+    "transformers>=4.46.0,<5",
+    "accelerate==0.31.0",
+    "bitsandbytes==0.43.3",
+    "setuptools>=75.8.0,<76",
+    "uvicorn>=0.34.2,<0.35",
+    "pydantic==2.10.6",
+    "llama-cloud==0.1.5",
+    "llama-index==0.11.22",
+    "llama-index-agent-openai==0.3.4",
+    "llama-index-cli==0.3.1",
+    "llama-index-core==0.11.22",
+    "llama-index-embeddings-langchain==0.2.1",
+    "llama-index-embeddings-openai==0.2.5",
+    "llama-index-indices-managed-llama-cloud==0.6.0",
+    "llama-index-legacy==0.9.48.post4",
+    "llama-index-llms-langchain==0.4.2",
+    "llama-index-llms-openai==0.2.16",
+    "llama-index-multi-modal-llms-openai==0.2.3",
+    "llama-index-program-openai==0.2.0",
+    "llama-index-question-gen-openai==0.2.0",
+    "llama-index-readers-file==0.2.2",
+    "llama-index-readers-llama-parse==0.3.0",
+    "llama-parse==0.5.14",
+    "llama-index-retrievers-bm25==0.4.0",
+    "langchain==0.3.7",
+    "langchain-community==0.3.7",
+    "langchain-ollama==0.2.0",
+    "langchain-core==0.3.19",
+    "langgraph==0.2.50",
+    "ray[serve]==2.35.0",
+    "streamlit>=1.36.0,<2",
+    "streamlit-autorefresh>=1.0.1,<2",
+    "loguru==0.7.2",
+    "cython==3.0.11",
+    "wheel==0.44.0",
+    "jinja2==3.1.4",
+    "vllm==0.6.3.post1",
+    "openpyxl>=3.1.2,<4",
+    "sentence-transformers>=3.0.0,<4",
+    "sse-starlette>=2.1.0,<3",
+    "translate>=3.6.1,<4",
+    "python-dotenv>=1.0.1,<2",
+    "datasets>=2.20.0,<3",
+    "ragas>=0.1.9,<0.2",
+    "docx2txt>=0.8,<0.9",
+    "toml>=0.10.2,<0.11",
+    "ollama==0.3.3",
+    "pdfplumber>=0.11.2,<0.12",
+    "python-docx>=1.1.2,<2",
+    "pymupdf==1.24.9",
+    "psycopg2-binary>=2.9.10,<3",
+    "sqlalchemy==2.0.35",
+    "pymysql==1.1.1",
+    "llama-index-vector-stores-postgres==0.2.6",
+    "deep-translator>=1.11.4,<2",
+    "opencc==1.1.6",
+    "mcp>=1.10.1",
+    "mlflow>=3.1.1",
+    "fastapi-mcp>=0.3.6",
+    "fastapi>=0.115.14",
+]
+license = { text = "MIT" }
+keywords = [
+    "mcp",
+    "llm",
+    "automation",
+    "web",
+    "http",
+    "streamable",
+    "stateless",
+]
+
+[dependency-groups]
+dev = ["ipykernel>=6.29.5,<7"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/*"]
+
+[tool.hatch.build.targets.wheel]
+include = ["src/*"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src/*" = "*"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

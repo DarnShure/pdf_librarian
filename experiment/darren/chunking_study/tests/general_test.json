@@ -1,0 +1,17 @@
+{
+    "primary_sources" : [
+        "/media/disk0/darren/testing/chatbot_api/experiment/darren/chunking_study/primary_sources/1_關於神通資訊科技股份有限公司.docx"  
+    ],
+
+    "questions" : 
+    [
+        {
+            "id" : "",
+            "context" : "",
+            "question" : "神通資訊科技股份2024年達到什麽里程碑？",
+            "answer" : null,
+            "score" : null,
+            "artifact" : null
+        }
+    ]
+}
